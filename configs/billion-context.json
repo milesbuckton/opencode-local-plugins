@@ -1,0 +1,17 @@
+{
+  "native": {
+    "attachLanePriority": [
+      "opencode"
+    ]
+  },
+  "network": {
+    "throttle429Enabled": false
+  },
+  "providers": {},
+  "mitm": {
+    "domains": [
+      "daily-cloudcode-pa.googleapis.com",
+      "cloudcode-pa.googleapis.com"
+    ]
+  }
+}
